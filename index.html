@@ -4,8 +4,8 @@ layout: default
 <div class="hero py-5">
   <div class="container">
     <p class="stage-label mb-2">A playbook from API Evangelist &amp; <a href="https://www.linkedin.com/posts/the-cuny-office-of-research-is-pleased-to-share-7485332341750640641-znak/">Ryan Geftman-Gold</a></p>
-    <h1>APIs for Academic Research</h1>
-    <p class="lead mb-0" style="max-width: 46rem;">How universities can use web APIs to get research out of the journal and into the world, and how the impact it makes can come back to strengthen the research.</p>
+    <h1>APIs for Academic Research at CUNY</h1>
+    <p class="lead mb-0" style="max-width: 46rem;">How the City University of New York can use web APIs to get its research out of the journal and into the world, and how the impact it makes can come back to strengthen the research.</p>
   </div>
 </div>
 
@@ -15,6 +15,7 @@ layout: default
       <div class="side-nav">
         <a href="#summary">Executive summary</a>
         <a href="#why-apis">Why APIs matter</a>
+        <a href="#cuny-today">Where CUNY starts</a>
         <a href="#stages">The stages at a glance</a>
         <a href="#assess">1. Assess</a>
         <a href="#pilot">2. Pilot</a>
@@ -22,6 +23,7 @@ layout: default
         <a href="#sustain">4. Sustain</a>
         <a href="#impact">5. Feedback &amp; impact</a>
         <a href="#story">Throughout: tell the story</a>
+        <a href="#first-pilots">CUNY's first pilots</a>
         <a href="#next">Repeat and grow</a>
         <a href="#assessment" class="mt-3 fw-semibold">Request an assessment</a>
       </div>
@@ -31,6 +33,7 @@ layout: default
       <select class="form-select d-lg-none mb-3" aria-label="Jump to section" onchange="location.hash=this.value">
         <option value="summary">Executive summary</option>
         <option value="why-apis">Why APIs matter</option>
+        <option value="cuny-today">Where CUNY starts</option>
         <option value="stages">The stages at a glance</option>
         <option value="assess">1. Assess</option>
         <option value="pilot">2. Pilot</option>
@@ -38,19 +41,20 @@ layout: default
         <option value="sustain">4. Sustain</option>
         <option value="impact">5. Feedback &amp; impact</option>
         <option value="story">Throughout: tell the story</option>
+        <option value="first-pilots">CUNY's first pilots</option>
         <option value="next">Repeat and grow</option>
       </select>
 
       <section class="pb" id="summary">
         <h2>Executive summary</h2>
-        <p>This page comes out of a conversation between <a href="https://www.linkedin.com/posts/the-cuny-office-of-research-is-pleased-to-share-7485332341750640641-znak/">Ryan Geftman-Gold</a> and me, <a href="https://apievangelist.com/about/kin-lane/">Kin Lane</a>, about how much brilliant work inside universities never reaches the people who could use it. A university is an industrial research lab: full of scientists, PhDs and sometimes Nobel laureates. Too often the work stops at publication, because publishing is what academia rewards.</p>
+        <p>This page comes out of a conversation between <a href="https://www.linkedin.com/posts/the-cuny-office-of-research-is-pleased-to-share-7485332341750640641-znak/">Ryan Geftman-Gold</a> and me, <a href="https://apievangelist.com/about/kin-lane/">Kin Lane</a>, about how much brilliant work inside CUNY never reaches the people who could use it. CUNY is an industrial research lab spread across 26 colleges and schools: full of scientists, PhDs and sometimes Nobel laureates. Too often the work stops at publication, because publishing is what academia rewards.</p>
         <p>Web APIs are how nearly every technology of this century reaches people. They're how payments, messaging, maps, commerce and AI got into the apps we use every day. The same approach can take a research group's data, models and tools and make them available to other researchers, companies, developers and communities.</p>
-        <p>This playbook lays out five stages for doing that: <strong>assess</strong> what you have, <strong>pilot</strong> a first API, <strong>scale</strong> it to a community, <strong>sustain</strong> it as a dependable service, and build the <strong>feedback loops</strong> that bring real-world use back to the research, <strong>telling the story</strong> all the way through. Most assessments begin before anything is public, while work is unpublished, patents are pending or the institution is still deciding what to share, and that's expected. It's a living document, and it's <a href="https://github.com/api-evangelist/academic-research">open and forkable on GitHub</a>. Each assessment we do will improve it.</p>
+        <p>This playbook lays out five stages for doing that at CUNY: <strong>assess</strong> what you have, <strong>pilot</strong> a first API, <strong>scale</strong> it to a community, <strong>sustain</strong> it as a dependable service, and build the <strong>feedback loops</strong> that bring real-world use back to the research, <strong>telling the story</strong> all the way through. Most assessments begin before anything is public, while work is unpublished, patents are pending or the institution is still deciding what to share, and that's expected. Each stage names what CUNY already has to build on, drawn from <a href="https://cuny.apievangelist.com/">CUNY Exploration</a>, where I map what every CUNY college publishes today. It's a living document, and it's <a href="https://github.com/api-evangelist/academic-research">open and forkable on GitHub</a>.</p>
       </section>
 
       <section class="pb" id="why-apis">
         <h2>Why APIs matter</h2>
-        <p>An API isn't rocket science. It's the web, serving JSON instead of HTML, so software can read it as easily as people read a web page. Universities already run on APIs: library systems, student information systems, learning management systems, research computing, and now AI.</p>
+        <p>An API isn't rocket science. It's the web, serving JSON instead of HTML, so software can read it as easily as people read a web page. CUNY already runs on APIs: Brightspace, the Alma and Primo library systems, Academic Works, and now the CUNY AI Lab's model API and MCP server.</p>
         <p>The private sector shows what happens when valuable capabilities become APIs. <a href="https://apis.io/providers/stripe/">Stripe</a> made payments something any developer could add in an afternoon. <a href="https://apis.io/providers/twilio/">Twilio</a> did the same for phone and text messaging. <a href="https://apis.io/providers/salesforce/">Salesforce</a>, <a href="https://apis.io/providers/ebay/">eBay</a> and <a href="https://apis.io/providers/facebook/">Facebook</a> grew whole ecosystems of partners by opening their platforms. Research data and methods can work the same way.</p>
         <p>Plenty of research infrastructure already works this way. Researchers use these APIs every day:</p>
         <ul>
@@ -73,6 +77,21 @@ layout: default
           <li><a href="https://providers.apievangelist.com/providers/ubc/">University of British Columbia</a></li>
         </ul>
         <p>The Census Bureau story shows what's possible. When I first talked with them in 2011, they wouldn't do an API: it was census data, and they couldn't put opinions on it. But plenty of people were already downloading the data and using it, and the Bureau had no way to hear from them. When they finally launched an API, they found a long tail of users doing interesting things, and that feedback changed how they ran the census. I wrote about it at the time in <a href="https://apievangelist.com/2014/06/04/how-will-the-us-census-bureau-api-influence-the-2020-census/">How Will The US Census Bureau API Influence the 2020 Census?</a></p>
+      </section>
+
+
+      <section class="pb" id="cuny-today">
+        <h2>Where CUNY starts</h2>
+        <p>CUNY is further along than it looks. When I mapped it from the outside, college by college, here's what was already there:</p>
+        <ul>
+          <li><strong>Open data.</strong> Eight CUNY datasets on the <em>State</em> portal, <a href="https://data.ny.gov/">data.ny.gov</a>, cover campuses, enrollment, retention and graduation, programs, degrees and staff. They are already APIs.</li>
+          <li><strong>Scholarship.</strong> <a href="https://academicworks.cuny.edu/">Academic Works</a> exposes every college's articles, theses, dissertations and archives over OAI-PMH, in 280 collections.</li>
+          <li><strong>AI.</strong> The CUNY AI Lab publishes a model API, an MCP server and open-source client libraries.</li>
+          <li><strong>Websites.</strong> 12 of 27 college and school websites answer an open WordPress REST API.</li>
+          <li><strong>Research data.</strong> DataCite lists 2,118 datasets with a creator affiliated with CUNY. Almost none of them have an API.</li>
+        </ul>
+        <p>Across a design-first API for every college, 194 of 296 operations are bound to a public source that answers today. What's missing is the layer that joins it all: the same college goes by up to five names in the State's own datasets, and nothing lists what exists. See the full <a href="https://cuny.apievangelist.com/inventory/">CUNY API inventory</a> and the <a href="https://cuny.apievangelist.com/">API for each college</a>.</p>
+        <p>So the playbook at CUNY isn't starting from zero. It's about turning research, the part that has the least API today, into the same kind of building block.</p>
       </section>
 
       <section class="pb" id="stages">
@@ -113,6 +132,7 @@ layout: default
           <li><strong>Exclusions.</strong> Adjacent topics that look similar but aren't the work, so the search stays focused.</li>
         </ol>
         <p>The researchers review the vocabulary before any searching starts. Unpublished work is searched <em>with</em>, never published. Search agents use the vocabulary to cast a wide net, and every result is checked by hand before it reaches the landscape.</p>
+        <p><strong>At CUNY:</strong> the assessment starts from the <a href="https://cuny.apievangelist.com/research/">ranked list of CUNY research data that's ready for an API</a> and from the college's own page on <a href="https://cuny.apievangelist.com/">CUNY Exploration</a>. The private track runs through the college's research office, CUNY's technology commercialization office and, where human subjects are involved, the IRB.</p>
         <p id="assessment" class="mt-3"><a class="cta" href="mailto:kin@apievangelist.com?subject=Research%20API%20assessment">Request an assessment</a></p>
       </section>
 
@@ -123,6 +143,7 @@ layout: default
         <p>The assessment becomes a design: the resources the API exposes, the vocabulary that describes them, and a machine-readable contract (OpenAPI) that people and software can both read. The first version should be modest. Read-only, openly licensed data is the easiest place to start.</p>
         <p>Research often has layers, and each can be its own part of an API: the vocabulary or domain model, the results (measurements, rankings, predictions), and the evidence and provenance behind each result. Publishing the vocabulary first lets people understand and align with the work before they see a single result. Pilots with outside partners can begin with sample or sandbox data under a simple agreement.</p>
         <p>An API doesn't have to start as infrastructure. It can be as simple as a well-structured JSON or CSV file published on GitHub, with notes on what it is and how to use it. Pilot it with a handful of trusted users, like a partner lab, a class or one outside collaborator, and watch what they do with it.</p>
+        <p><strong>At CUNY:</strong> pilots can reuse what CUNY already runs. Publish on GitHub alongside the <a href="https://github.com/CUNY-AI-Lab">CUNY AI Lab's repositories</a>, deposit versioned files in Academic Works so they get a citable record, and use CUNY's college keys (IPEDS, TAP code, Academic Works set) so the data joins the rest of the university's.</p>
         <p>Safety belongs here, not as an afterthought: de-identification, consent, review-board approvals, access controls and rate limits.</p>
       </section>
 
@@ -134,6 +155,7 @@ layout: default
         <p>It doesn't matter how you make a pass, as long as it's easy for the receiver to catch. Your users shouldn't have to become experts in your field to benefit from your work. Make it discoverable too, by people searching the web and by AI agents. Machine-readable descriptions help. Those include an OpenAPI contract, a domain model or JSON-LD, a provenance schema, an <code>llms.txt</code> file, agent cards, published plans and rate limits, and listings in API catalogs.</p>
         <p>Not everyone needs the same access. <strong>Readers</strong> use the data to build applications and analyses. <strong>Contributors</strong> are vetted and can add new data, with provenance as the condition for writing. <strong>Stewards</strong> are recognized experts who help evolve the structure itself. Each role gets its own vetting, terms and feedback channel.</p>
         <p>Protect researchers' time. An open API attracts people building quick apps, many of them with AI, and their questions can turn a lab into a help desk. A sandbox, clear documentation, examples, a community forum and scheduled office hours keep the researchers doing research.</p>
+        <p><strong>At CUNY:</strong> make every research API discoverable in one place. A shared CUNY catalog, like the <a href="https://cuny.apievangelist.com/">one I've started</a>, with an <code>llms.txt</code>, shared schemas and Agent Skills, lets a student, a city agency or an AI agent find research across all 26 colleges and schools instead of one website at a time.</p>
         <p>Measure what matters: who signs up, what they call, and what they build.</p>
       </section>
 
@@ -144,6 +166,7 @@ layout: default
         <p>People only build on what they can count on. This stage defines plans and access tiers, rate limits, licensing and terms, versioning, and how changes and retirements will be communicated. A common pattern is free access for research and education, with commercial terms for companies building products.</p>
         <p>Pricing can follow how the data is used. Options include a free sandbox or sample tier, paid access to specific parts of the data, volume-based plans, separate terms for training AI models, and institutional or partner licenses. There are usually two speeds to revenue. A developer community moves faster. Partnerships with established organizations take longer, but bring credibility.</p>
         <p>Spell out <strong>provenance and AI terms</strong>. If trust in the research depends on its evidence trail, the terms should say what attribution and evidence an application must preserve or show, and whether the data may be used to train or ground AI models. Research with clear provenance can be an antidote to unsourced AI-generated text, but only if that provenance travels with the data.</p>
+        <p><strong>At CUNY:</strong> CUNY is a public university serving New York. The natural pattern is free access for New York's agencies, schools, community groups and CUNY's own students and researchers, and commercial terms for companies building products. The City and State are among the most likely first users; <a href="https://nyc.apievangelist.com/">NYC Exploration</a> shows how many city agencies would benefit from research data they can call.</p>
         <p>Done well, revenue and partnerships sustain the research rather than distract from it. They can fund maintenance, students and new work, and they put the research inside products used in clinics, classrooms, stores and homes.</p>
       </section>
 
@@ -154,6 +177,7 @@ layout: default
         <p>This is the stage that matters most to researchers. An API creates feedback loops a publication never will. Partners, other institutions, companies and developers ask for things, report problems, combine your work with other sources, and show you uses you never imagined.</p>
         <p>Feedback can shape the structure as well as the data. With a versioned API, vetted experts can help refine the vocabulary, the categories and the relationships, and the next version reflects what the community has learned.</p>
         <p>That feedback lets the core research iterate and evolve to meet the needs of specific markets and communities. It connects researchers who would never otherwise meet, across departments, campuses and institutions. And it produces evidence of real-world impact that funders, administrators and policymakers can see.</p>
+        <p><strong>At CUNY:</strong> the feedback loop crosses campuses. A weather-station API at City College, a population dataset at the Institute for Demographic Research and a justice dashboard at John Jay serve overlapping communities. Shared keys and one catalog let those communities find all three, and let the researchers find each other.</p>
         <p>Then it loops back to the beginning: what you learn here shapes the next assessment.</p>
       </section>
 
@@ -165,13 +189,27 @@ layout: default
         <p>Stories bring partners, developers and funders forward between papers. They also give researchers a way to explain their work on their own terms. Every stage of the playbook produces material for them.</p>
       </section>
 
+
+      <section class="pb" id="first-pilots">
+        <h2>CUNY's first pilots</h2>
+        <p>These CUNY research resources are already public and structured, and each is one documented, versioned step from being an API. They're the natural first runs through this playbook:</p>
+        <ul>
+          <li><strong>The NY Urban Hydro-Meteorological Testbed</strong> (City College, NOAA CESSRST): about 21 weather stations across the five boroughs, every 15 minutes since 2018, published today as one CSV file per station.</li>
+          <li><strong>Population, coastal and climate-migration datasets</strong> (CUNY Institute for Demographic Research): versioned data on Harvard Dataverse that one API could serve by country, scenario and year.</li>
+          <li><strong>Justice dashboards</strong> (John Jay College's Data Collaborative for Justice).</li>
+          <li><strong>The community media directory</strong> (Craig Newmark Graduate School of Journalism).</li>
+          <li><strong>The air-quality archive</strong> (City College).</li>
+        </ul>
+        <p>The details, scores and what each still needs are on <a href="https://cuny.apievangelist.com/research/">CUNY research data ready for an API</a>.</p>
+      </section>
+
       <section class="pb" id="next">
         <h2>Repeat and grow</h2>
-        <p>This playbook will be built in the open and will change with every assessment. When an institution agrees, we'll add worked examples of what we found, what we built, and what happened next. The goal is a playbook any university can fork and use.</p>
+        <p>This playbook will be built in the open and will change with every assessment. As CUNY research groups take it up, I'll add worked examples of what we found, what we built and what happened next, with each group's agreement. It's written for CUNY, and any other university can fork it and use it.</p>
         <p><strong>This playbook is forkable.</strong> The whole page lives in a public GitHub repository at <a href="https://github.com/api-evangelist/academic-research">github.com/api-evangelist/academic-research</a>. Fork it to adapt the stages for your own institution, or open an issue or pull request to suggest improvements.</p>
-        <p>If your group has research data, content or tools that deserve a wider audience, I'd like to hear about it. We'll start by assessing what you have.</p>
+        <p>If your CUNY research group has data, content or tools that deserve a wider audience, I'd like to hear about it. We'll start by assessing what you have.</p>
         <p><a class="cta" href="mailto:kin@apievangelist.com?subject=Research%20API%20assessment">Request an assessment</a></p>
-        <p class="small text-muted mt-3">Last updated November 9, 2026.</p>
+        <p class="small text-muted mt-3">Last updated December 21, 2026.</p>
       </section>
     </div>
   </div>

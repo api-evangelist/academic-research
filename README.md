@@ -1,6 +1,6 @@
-# APIs for Academic Research
+# APIs for Academic Research at CUNY
 
-**A playbook from [API Evangelist](https://apievangelist.com) and [Ryan Geftman-Gold](https://www.linkedin.com/posts/the-cuny-office-of-research-is-pleased-to-share-7485332341750640641-znak/) for using web APIs to move academic research beyond publication.**
+**A playbook for the City University of New York, from [API Evangelist](https://apievangelist.com) and [Ryan Geftman-Gold](https://www.linkedin.com/posts/the-cuny-office-of-research-is-pleased-to-share-7485332341750640641-znak/) for using web APIs to move academic research beyond publication.**
 
 Live at **https://academic-research.apievangelist.com**
 
